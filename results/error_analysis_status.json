@@ -1,0 +1,8 @@
+{
+  "actual_failures": 53,
+  "minimum_ten_met": true,
+  "human_review": "pending",
+  "note": "All failures retained. Never fabricate cases if fewer than ten exist.",
+  "detailed_cases": 12,
+  "interpretation_type": "Assistant textual review with exact SVM feature contributions, not human annotations"
+}

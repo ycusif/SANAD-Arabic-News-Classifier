@@ -1,0 +1,26 @@
+test_arabic_clean (test_system.AlgorithmsTest.test_arabic_clean) ... ok
+test_cosine_dense (test_system.AlgorithmsTest.test_cosine_dense) ... ok
+test_cosine_sparse (test_system.AlgorithmsTest.test_cosine_sparse) ... ok
+test_duplicate_conflict (test_system.AlgorithmsTest.test_duplicate_conflict) ... ok
+test_empty_rouge (test_system.AlgorithmsTest.test_empty_rouge) ... ok
+test_html (test_system.AlgorithmsTest.test_html) ... ok
+test_lead (test_system.AlgorithmsTest.test_lead) ... ok
+test_missing_data (test_system.AlgorithmsTest.test_missing_data) ... ok
+test_models_and_train_only_vocabulary (test_system.AlgorithmsTest.test_models_and_train_only_vocabulary) ... ok
+test_near_duplicates (test_system.AlgorithmsTest.test_near_duplicates) ... ok
+test_negation_retained (test_system.AlgorithmsTest.test_negation_retained) ... ok
+test_no_stem_option (test_system.AlgorithmsTest.test_no_stem_option) ... ok
+test_retrieval (test_system.AlgorithmsTest.test_retrieval) ... ok
+test_rouge_identity (test_system.AlgorithmsTest.test_rouge_identity) ... ok
+test_rouge_lcs (test_system.AlgorithmsTest.test_rouge_lcs) ... ok
+test_sentence_boundaries (test_system.AlgorithmsTest.test_sentence_boundaries) ... ok
+test_stem_minimum (test_system.AlgorithmsTest.test_stem_minimum) ... ok
+test_summary_extractive (test_system.AlgorithmsTest.test_summary_extractive) ... ok
+test_top_k (test_system.AlgorithmsTest.test_top_k) ... ok
+test_word2vec_reproducible (test_system.AlgorithmsTest.test_word2vec_reproducible) ... ok
+test_zero_query (test_system.AlgorithmsTest.test_zero_query) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.082s
+
+OK

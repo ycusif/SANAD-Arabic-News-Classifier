@@ -1,0 +1,15 @@
+{
+  "H1": {
+    "supported_on_validation": true,
+    "sparse": "validation-selected TF-IDF SVM",
+    "dense": "w2v100_svm",
+    "difference": 0.044084690832782436
+  },
+  "H2": {
+    "supported_on_validation": false,
+    "difference": -0.0014115479937533149
+  },
+  "H3": {
+    "status": "requires independent reference summaries"
+  }
+}

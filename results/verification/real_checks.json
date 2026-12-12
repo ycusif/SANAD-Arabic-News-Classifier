@@ -1,0 +1,15 @@
+{
+  "unit_tests": 21,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "real_data": true,
+  "sample_hash_unchanged": true,
+  "split_hash_unchanged": true,
+  "model_choice_preserved": true,
+  "saved_predictions_reproduce": true,
+  "app_load": true,
+  "app_real_prediction_summary_retrieval": true,
+  "app_neighbours": true,
+  "app_invalid_input": true,
+  "source_compiles": true
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "file": "bow_nb_13.joblib",
+    "bytes": 439878,
+    "sha256": "d0a2f96345d2192690f98d6c34d0c61d0a4f12db35a5b8446ac3555cd751eddb"
+  },
+  {
+    "file": "bow_nb_37.joblib",
+    "bytes": 439878,
+    "sha256": "d052f5e64934cd0131efb12a5a66ed2eb1007ce6719c8d3d7882388afd3afb70"
+  },
+  {
+    "file": "bow_nb_73.joblib",
+    "bytes": 439878,
+    "sha256": "8fcba767599b19bdb31fbef8c18279646068bad7bac1b0966c94989c36d80f6d"
+  },
+  {
+    "file": "demo_bundle.joblib",
+    "bytes": 17285663,
+    "sha256": "38b54f0c34f19527486a66bdd42a7ae701b04fbfdfd264282751ac90b304f58f"
+  },
+  {
+    "file": "majority_13.joblib",
+    "bytes": 221,
+    "sha256": "3bfcc7fe6673b626fc739e10560b554756f874a02b86d1ce16ee23c3a15d0009"
+  },
+  {
+    "file": "majority_37.joblib",
+    "bytes": 222,
+    "sha256": "c3d375e4de7bc9ea42a3fa71c4bdaf6437e5eea4a5d96ccf39a87b2b66f263b6"
+  },
+  {
+    "file": "majority_73.joblib",
+    "bytes": 221,
+    "sha256": "82deec3d2b570a76fe17904d7c005fca26d097a014c4fcbbbbee007a4bfc231e"
+  },
+  {
+    "file": "tfidf_nb_13.joblib",
+    "bytes": 1363447,
+    "sha256": "6cefeccb0041b49c388a7d17917c1932aa787b0025c465b99b7ad4491c8944b7"
+  },
+  {
+    "file": "tfidf_nb_37.joblib",
+    "bytes": 1363447,
+    "sha256": "c50b93936fa578483b5f9ac7764de0f15bdfc5103ec5e370027965b673184e35"
+  },
+  {
+    "file": "tfidf_nb_73.joblib",
+    "bytes": 1363447,
+    "sha256": "21fbf9f20895b12cfd1b3b092462f9cd01582a76d164f15885dd087a31ffa76c"
+  },
+  {
+    "file": "tfidf_nb_a01_13.joblib",
+    "bytes": 1382267,
+    "sha256": "630d7a1b7b297b1a22539286b1a15f96b48fe9c8f7b5dfa5c6973daf661e3ba1"
+  },
+  {
+    "file": "tfidf_nb_a01_37.joblib",
+    "bytes": 1382268,
+    "sha256": "b684bb2e90a4733295c5870d742d54e62735060e045ba09d76dcdc60257fee90"
+  },
+  {
+    "file": "tfidf_nb_a01_73.joblib",
+    "bytes": 1382268,
+    "sha256": "9e6a282f82c5a3d119c6b910d242b3380eafaaa661c434e527cafedeb082c981"
+  },
+  {
+    "file": "tfidf_svm_bigram_13.joblib",
+    "bytes": 2640769,
+    "sha256": "57f127c61f8f75eb20ad10b4775c0aba00da78cc368246b3caa35acd680e2684"
+  },
+  {
+    "file": "tfidf_svm_bigram_37.joblib",
+    "bytes": 2640771,
+    "sha256": "c3121f9d87fdad58f1f5822bcf64efa4d48d4b1a9a98f0af317628de970589ec"
+  },
+  {
+    "file": "tfidf_svm_bigram_73.joblib",
+    "bytes": 2640770,
+    "sha256": "03799012a6753fcae259b91c923b888bd8cf5725997a3bc46b53ea9dbb77687f"
+  },
+  {
+    "file": "tfidf_svm_c05_13.joblib",
+    "bytes": 1295876,
+    "sha256": "081d9b7999ece7be810ca322c367a5429667651dbba4e3aa4451b66305ec659a"
+  },
+  {
+    "file": "tfidf_svm_c05_37.joblib",
+    "bytes": 1295876,
+    "sha256": "211c55046d0e4ee3d38f3b567b3667a2ac69c5041b7861d647989a3e25a016cb"
+  },
+  {
+    "file": "tfidf_svm_c05_73.joblib",
+    "bytes": 1295876,
+    "sha256": "184f819eebc29da128ea07a47bdfb6684401a5e0cf9c5e122a43025b4066bbc2"
+  },
+  {
+    "file": "tfidf_svm_c2_13.joblib",
+    "bytes": 1297844,
+    "sha256": "b80244796bc8f3445354632d54f79f249996838a5ed96d19316050cf4ffcf841"
+  },
+  {
+    "file": "tfidf_svm_c2_37.joblib",
+    "bytes": 1297844,
+    "sha256": "666475bbe5a47f60d81a7a936707a78187c22547f7466d53d4918858c9a84ad2"
+  },
+  {
+    "file": "tfidf_svm_c2_73.joblib",
+    "bytes": 1297844,
+    "sha256": "7fcae4550f92cd88e679e4740958619c28c754cb128d6ada7d5ea1ff4b64b590"
+  },
+  {
+    "file": "tfidf_svm_full_13.joblib",
+    "bytes": 1297078,
+    "sha256": "986f01dccdd9195bd3bba53eab1da7e9536b9b60f22b54424f191c9b502e75f4"
+  },
+  {
+    "file": "tfidf_svm_full_37.joblib",
+    "bytes": 1297078,
+    "sha256": "dd2b57004ca2bd29fc72556ae2a4e633d2a56b65564ccc0dc690ad07375a3482"
+  },
+  {
+    "file": "tfidf_svm_full_73.joblib",
+    "bytes": 1297079,
+    "sha256": "dd40b3a2381ed3bf00c853229efae9f82dd362fba2aff9201b0601c998b4b608"
+  },
+  {
+    "file": "tfidf_svm_keep_stops_13.joblib",
+    "bytes": 1297309,
+    "sha256": "1b021fe571f1bad54a91a9a3f7a188dc38eefcbdb0ac48cf982828f22b3a046c"
+  },
+  {
+    "file": "tfidf_svm_keep_stops_37.joblib",
+    "bytes": 1297308,
+    "sha256": "f4cfc3f0ff8feaa2bcc26cff6879c11538735c3a70ebf38a2705b585932e0bd4"
+  },
+  {
+    "file": "tfidf_svm_keep_stops_73.joblib",
+    "bytes": 1297308,
+    "sha256": "cf38a7a413d5c1f86a20a72362ffdd2cc9609495c7c6057f0c0d26789697ca26"
+  },
+  {
+    "file": "tfidf_svm_no_norm_stem_13.joblib",
+    "bytes": 1304270,
+    "sha256": "1b4455f6a278cafad70c7d0afbdc45eda572c9e33ff15da0c810716683f64616"
+  },
+  {
+    "file": "tfidf_svm_no_norm_stem_37.joblib",
+    "bytes": 1304270,
+    "sha256": "cd93c84642347463fefb284841d6ed2e9d16fdda11107e8d8360d876a3930780"
+  },
+  {
+    "file": "tfidf_svm_no_norm_stem_73.joblib",
+    "bytes": 1304270,
+    "sha256": "e217f2cd97feffc1fda5de548fbead8574da30712dac27f8f99686d742835f55"
+  },
+  {
+    "file": "tfidf_svm_no_stem_13.joblib",
+    "bytes": 1302806,
+    "sha256": "7bb6757b4338e12031cd54bbde0c4d75c1673cdd370a17ef80b15d8dea2d0a2c"
+  },
+  {
+    "file": "tfidf_svm_no_stem_37.joblib",
+    "bytes": 1302807,
+    "sha256": "ed77fd6eeda4bb14e4033b04bef2ca6f74856ae191092f13165257e9066a9a14"
+  },
+  {
+    "file": "tfidf_svm_no_stem_73.joblib",
+    "bytes": 1302807,
+    "sha256": "f2413b7f90231d3c9fa74958419be69f2bd2ac00a09de5ad726da17b5c2d47ff"
+  },
+  {
+    "file": "w2v100_svm_13.joblib",
+    "bytes": 7340925,
+    "sha256": "73b8165bbd685cd8f8deb8b2516455710d0c2c6d81e46ab576c86db90d3dfb7a"
+  },
+  {
+    "file": "w2v100_svm_37.joblib",
+    "bytes": 7354426,
+    "sha256": "927d1979959d2c95fd67841b8d7459bfaa2d9f644bb215733125a239ca751b87"
+  },
+  {
+    "file": "w2v100_svm_73.joblib",
+    "bytes": 7334793,
+    "sha256": "1ff10d00b9d7f70f5b926e3a6b1d013595c27f580063025fb96074c3f21cdc99"
+  },
+  {
+    "file": "w2v50_svm_13.joblib",
+    "bytes": 3874663,
+    "sha256": "400c70520ed778bea11c5982c4de00804995dccb0e7fd31cd13390499b98cb21"
+  },
+  {
+    "file": "w2v50_svm_37.joblib",
+    "bytes": 3874265,
+    "sha256": "185d551f8dcde573e2adaef7cac976090dd461bc21a46790814afaccfcd4a794"
+  },
+  {
+    "file": "w2v50_svm_73.joblib",
+    "bytes": 3872608,
+    "sha256": "0b9abf303d84ec99983c91b2ee7b49bd07ff2af0e7eaed3bb0886a60ba39f98a"
+  }
+]

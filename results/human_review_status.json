@@ -1,0 +1,6 @@
+{
+  "required_articles": 30,
+  "completed_human_reviews": 0,
+  "worksheet": "data_external\\human_summary_review.csv",
+  "note": "Human review cannot be invented. Automated headline ROUGE is reported separately."
+}

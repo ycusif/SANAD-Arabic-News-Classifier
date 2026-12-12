@@ -1,0 +1,13 @@
+{
+  "report_pages": 14,
+  "slides_pages": 12,
+  "four_contribution_pdfs": true,
+  "notebooks_passed": 5,
+  "executed_code_cells": 16,
+  "notebook_outputs_saved": true,
+  "required_launch_files": true,
+  "stale_status_removed": true,
+  "local_demo_health_http": 200,
+  "local_demo_page_http": 200,
+  "pdf_visual_review": "Report and slide contact sheets inspected; layout fits pages; PDFs contain raster text."
+}

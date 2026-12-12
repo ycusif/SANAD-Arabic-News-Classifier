@@ -1,0 +1,18 @@
+{
+  "reference_type": "Publisher Title field; headline-overlap proxy, NOT gold summary",
+  "model_inputs": "Body only; no title concatenation",
+  "n_articles": 735,
+  "deterministic_summaries": true,
+  "sd_unit": "articles, not model seeds",
+  "rougeL_difference_tfidf_minus_lead": 0.0091006145335234,
+  "paired_bootstrap_95_ci": [
+    0.003690999198117248,
+    0.014962791535129702
+  ],
+  "bootstrap_seed": 2026,
+  "bootstrap_replicates": 2000,
+  "human_review": "Not performed; worksheet exported; no ratings fabricated",
+  "limitation": "Headlines are much shorter than three-sentence outputs; F1 penalizes verbosity and does not establish overall summary quality.",
+  "headline_copy_audit": "headline_overlap_audit.json",
+  "sensitivity_results": "headline_overlap_sensitivity.csv"
+}

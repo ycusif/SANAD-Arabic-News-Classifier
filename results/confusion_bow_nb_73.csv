@@ -1,0 +1,8 @@
+﻿true_label,Culture,Finance,Medical,Politics,Religion,Sports,Tech
+Culture,97,2,0,4,1,1,0
+Finance,2,96,0,7,0,0,0
+Medical,0,0,104,0,0,0,1
+Politics,0,9,0,96,0,0,0
+Religion,2,1,1,1,100,0,0
+Sports,2,0,0,2,0,101,0
+Tech,0,1,6,0,0,0,98

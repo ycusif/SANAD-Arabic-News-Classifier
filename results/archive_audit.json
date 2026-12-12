@@ -1,0 +1,139 @@
+{
+  "outer_archive_sha256": "e80a437e19db95fb455d6dee39602351fb953168fab09b9a2c65e75903364ef5",
+  "inner_archive_sha256": {
+    "Akhbarona.zip": "5b531c512fa9a380749521a08e6d12ce81b0788c46eb34ccdc6337a4817f5f6b",
+    "Arabiya.zip": "fc5dc98dafdec55f5f4520fa6f106a7879ca280d2428f5949577283c84fabdca",
+    "Khaleej.zip": "a80b27dfea108402ca54ff886bafaf97086ee56d96e50d8f939094f792a88d0f",
+    "SANAD_SUBSET.zip": "1799a2e5c4774c7ea593271d09271120b30978410cc73c41d49b2663483aecee"
+  },
+  "collections": [
+    {
+      "archive": "Akhbarona.zip",
+      "publisher": "akhbarona",
+      "records": 78428,
+      "class_counts": {
+        "Culture": 6746,
+        "Finance": 9280,
+        "Medical": 12947,
+        "Politics": 13979,
+        "Religion": 7522,
+        "Sports": 15755,
+        "Tech": 12199
+      },
+      "missing_body": 70,
+      "missing_title": 78428,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 245.90211404090377,
+      "exact_body_duplicate_excess": 408,
+      "normalized_body_duplicate_excess": 1162,
+      "conflicting_normalized_groups": 36
+    },
+    {
+      "archive": "Arabiya.zip",
+      "publisher": "arabiya",
+      "records": 71246,
+      "class_counts": {
+        "Culture": 5619,
+        "Finance": 30076,
+        "Medical": 3715,
+        "Politics": 4368,
+        "Sports": 23058,
+        "Tech": 4410
+      },
+      "missing_body": 24,
+      "missing_title": 71246,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 230.1014372736715,
+      "exact_body_duplicate_excess": 38,
+      "normalized_body_duplicate_excess": 65,
+      "conflicting_normalized_groups": 3
+    },
+    {
+      "archive": "Khaleej.zip",
+      "publisher": "khaleej",
+      "records": 45500,
+      "class_counts": {
+        "Culture": 6500,
+        "Finance": 6500,
+        "Medical": 6500,
+        "Politics": 6500,
+        "Religion": 6500,
+        "Sports": 6500,
+        "Tech": 6500
+      },
+      "missing_body": 0,
+      "missing_title": 45500,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 357.7153186813187,
+      "exact_body_duplicate_excess": 15,
+      "normalized_body_duplicate_excess": 23,
+      "conflicting_normalized_groups": 0
+    },
+    {
+      "archive": "SANAD_SUBSET.zip",
+      "publisher": "akhbarona",
+      "records": 46900,
+      "class_counts": {
+        "Sports": 6700,
+        "Medical": 6700,
+        "Tech": 6700,
+        "Politics": 6700,
+        "Finance": 6700,
+        "Religion": 6700,
+        "Culture": 6700
+      },
+      "missing_body": 61,
+      "missing_title": 1,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 262.58004264392326,
+      "exact_body_duplicate_excess": 293,
+      "normalized_body_duplicate_excess": 588,
+      "conflicting_normalized_groups": 12
+    },
+    {
+      "archive": "SANAD_SUBSET.zip",
+      "publisher": "arabiya",
+      "records": 18500,
+      "class_counts": {
+        "Sports": 3700,
+        "Medical": 3700,
+        "Tech": 3700,
+        "Politics": 3700,
+        "Finance": 3700
+      },
+      "missing_body": 0,
+      "missing_title": 18478,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 229.04789189189188,
+      "exact_body_duplicate_excess": 0,
+      "normalized_body_duplicate_excess": 0,
+      "conflicting_normalized_groups": 0
+    },
+    {
+      "archive": "SANAD_SUBSET.zip",
+      "publisher": "khaleej",
+      "records": 45500,
+      "class_counts": {
+        "Sports": 6500,
+        "Medical": 6500,
+        "Tech": 6500,
+        "Politics": 6500,
+        "Finance": 6500,
+        "Religion": 6500,
+        "Culture": 6500
+      },
+      "missing_body": 0,
+      "missing_title": 45500,
+      "decode_errors": 0,
+      "mean_arabic_tokens": 357.7345714285714,
+      "exact_body_duplicate_excess": 15,
+      "normalized_body_duplicate_excess": 23,
+      "conflicting_normalized_groups": 0
+    }
+  ],
+  "sum_records_not_unique": 306074,
+  "normalized_hashes_in_multiple_collections": 91886,
+  "distinct_normalized_bodies_all_collections": 212242,
+  "warning": "Full publisher collections and supplied subsets overlap; totals must not be called unique SANAD size. Only Akhbarona from SANAD_SUBSET is used in the study.",
+  "metadata_status": "No README, version, licence or citation file in outer or nested ZIPs. Windows Zone.Identifier HostUrl=https://data.mendeley.com/ establishes host only; exact release cannot be proved."
+}

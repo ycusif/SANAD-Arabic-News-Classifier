@@ -1,0 +1,172 @@
+[
+  {
+    "name": "majority",
+    "representation": "majority",
+    "classifier": "majority",
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "bow_nb",
+    "representation": "bow",
+    "classifier": "nb",
+    "alpha": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_nb",
+    "representation": "tfidf",
+    "classifier": "nb",
+    "alpha": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_nb_a01",
+    "representation": "tfidf",
+    "classifier": "nb",
+    "alpha": 0.1,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_svm_c05",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 0.5,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_svm_full",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_svm_c2",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 2.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_svm_bigram",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 1.0,
+    "ngrams": 2,
+    "features": 40000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "tfidf_svm_no_stem",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": false
+    }
+  },
+  {
+    "name": "tfidf_svm_no_norm_stem",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": false,
+      "stopwords": true,
+      "stem": false
+    }
+  },
+  {
+    "name": "tfidf_svm_keep_stops",
+    "representation": "tfidf",
+    "classifier": "svm",
+    "C": 1.0,
+    "ngrams": 1,
+    "features": 20000,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": false,
+      "stem": true
+    }
+  },
+  {
+    "name": "w2v50_svm",
+    "representation": "word2vec",
+    "classifier": "svm",
+    "C": 1.0,
+    "dimensions": 50,
+    "window": 3,
+    "epochs": 3,
+    "max_tokens_per_document": 200,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  },
+  {
+    "name": "w2v100_svm",
+    "representation": "word2vec",
+    "classifier": "svm",
+    "C": 1.0,
+    "dimensions": 100,
+    "window": 3,
+    "epochs": 3,
+    "max_tokens_per_document": 200,
+    "preprocessing": {
+      "normalize": true,
+      "stopwords": true,
+      "stem": true
+    }
+  }
+]

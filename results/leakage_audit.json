@@ -1,0 +1,25 @@
+{
+  "pairs": {
+    "train_validation": {
+      "overlapping_ids": 0,
+      "overlapping_normalized_bodies": 0,
+      "overlapping_clusters": 0
+    },
+    "train_test": {
+      "overlapping_ids": 0,
+      "overlapping_normalized_bodies": 0,
+      "overlapping_clusters": 0
+    },
+    "validation_test": {
+      "overlapping_ids": 0,
+      "overlapping_normalized_bodies": 0,
+      "overlapping_clusters": 0
+    }
+  },
+  "final_sample_near_duplicate_excess": 0,
+  "final_sample_jaccard_threshold": 0.85,
+  "final_sample_candidates_checked": 0,
+  "publisher_count": 1,
+  "train_only_feature_fitting": "enforced by experiment.fit_model(train)",
+  "title_exclusion": "text contains parsed Body; title only used as held-out reference"
+}

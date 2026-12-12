@@ -1,0 +1,31 @@
+D01 New Team 1 — links and access record (12 December 2026)
+
+Candidate original SANAD release record (exact archive release/licence unverified):
+https://data.mendeley.com/datasets/57zpx667y9/2
+The local archive has no licence/readme; its Windows metadata identifies only
+Mendeley as download host. See results/archive_audit.json for exact fingerprint.
+
+Shared-drive dataset / model URL: NOT PROVIDED.
+Raw data: ../data_external/Arabicdataset.zip
+Trained demo: ../models_external/demo_bundle.joblib
+These exist on the project machine but are outside the ZIP. Supply an authorized
+shared folder and real access link before submission; no link has been fabricated.
+Hosted demo: not deployed. Working local demo: http://localhost:8501
+Launch using launch_demo.ps1. No dataset download is required on this machine.
+
+Reference identifiers used in the report (bibliographic locations):
+Mikolov et al. (2013), Efficient Estimation of Word Representations in Vector Space:
+https://arxiv.org/abs/1301.3781
+Mikolov et al. (2013), Distributed Representations of Words and Phrases and their Compositionality:
+https://arxiv.org/abs/1310.4546
+Lin (2004), ROUGE: A Package for Automatic Evaluation of Summaries:
+https://aclanthology.org/W04-1013/
+Salton and Buckley (1988), Term-weighting approaches in automatic text retrieval:
+https://doi.org/10.1016/0306-4573(88)90021-0
+Pedregosa et al. (2011), Scikit-learn: Machine Learning in Python:
+https://jmlr.org/papers/v12/pedregosa11a.html
+
+Authoritative university documents read completely:
+NLP_Final_Project_2026 (1).pdf — 8 pages
+NLP Teams and Projects - All Sections (1).pdf — 6 pages
+Both supplied under C:\Users\Lenovo\Downloads\.

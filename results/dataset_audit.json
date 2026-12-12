@@ -1,0 +1,119 @@
+{
+  "raw_records": 46900,
+  "too_short": 0,
+  "exact_unique_normalized": 7000,
+  "near_threshold": 0.85,
+  "near_candidates_checked": 6,
+  "near_edges": 5,
+  "conflict_records_removed": 0,
+  "retained": 6995,
+  "discarded": [
+    {
+      "id": "eb13a7f1324ef078a519bfef",
+      "reason": "duplicate",
+      "cluster": "5a9cad4799f4ce34c2ed2907"
+    },
+    {
+      "id": "bba372693cb0e4ebceaa8eaa",
+      "reason": "duplicate",
+      "cluster": "d1148f6c79dec5e5250b2ede"
+    },
+    {
+      "id": "90b9ba35f40c262c68771418",
+      "reason": "duplicate",
+      "cluster": "f50a10edb100853006153227"
+    },
+    {
+      "id": "bec43d91dd2e44fcbae3fee6",
+      "reason": "duplicate",
+      "cluster": "6ae5ba8eb20c3fafb3ae05c1"
+    },
+    {
+      "id": "cff3534e4646e5aa190c5524",
+      "reason": "duplicate",
+      "cluster": "3ef4a696859c2501d7158d00"
+    }
+  ],
+  "raw_class_counts": {
+    "Sports": 6700,
+    "Medical": 6700,
+    "Tech": 6700,
+    "Politics": 6700,
+    "Finance": 6700,
+    "Religion": 6700,
+    "Culture": 6700
+  },
+  "full_collection_exact_duplicates_removed": 462,
+  "full_collection_conflicting_records_removed": 138,
+  "full_collection_short_removed": 25,
+  "full_collection_missing_title_removed": 0,
+  "eligible_after_exact_filter": 46275,
+  "candidate_sample_size": 7000,
+  "near_duplicate_audit_scope": "Deterministic stratified candidate sample, after full Akhbarona exact deduplication; all final split records included",
+  "retained_class_counts": {
+    "Tech": 1000,
+    "Politics": 1000,
+    "Religion": 996,
+    "Culture": 1000,
+    "Medical": 999,
+    "Sports": 1000,
+    "Finance": 1000
+  },
+  "sample_size": 4900,
+  "sample_per_class_cap": 700,
+  "candidate_per_class_cap": 1000,
+  "split_seed": 2026,
+  "split_counts": {
+    "train": {
+      "Medical": 490,
+      "Finance": 490,
+      "Sports": 490,
+      "Tech": 490,
+      "Culture": 490,
+      "Religion": 490,
+      "Politics": 490
+    },
+    "validation": {
+      "Medical": 105,
+      "Culture": 105,
+      "Tech": 105,
+      "Finance": 105,
+      "Religion": 105,
+      "Sports": 105,
+      "Politics": 105
+    },
+    "test": {
+      "Politics": 105,
+      "Medical": 105,
+      "Sports": 105,
+      "Culture": 105,
+      "Finance": 105,
+      "Tech": 105,
+      "Religion": 105
+    }
+  },
+  "sample_sha256": "85f1e296b27b3c60f46b95243d700d6998f319624c9a12fc2421eefbd0570fba",
+  "splits_sha256": "0dcde46db8e734d228bfb72cce1cc5107d9d9ce6b9da9daebc6eb0e99694421a",
+  "source_sha256": "1799a2e5c4774c7ea593271d09271120b30978410cc73c41d49b2663483aecee",
+  "provenance": {
+    "dataset": "SANAD",
+    "source_url": "https://data.mendeley.com/",
+    "version": "Exact release unverified; local archive fingerprint identifies this study",
+    "license": "Not included in archive; cannot verify from available local metadata",
+    "license_evidence": "No licence or metadata files in outer/nested ZIPs; do not assume redistribution rights",
+    "verified_by": "Local archive inspection and Windows Zone.Identifier; scope limited to host, filenames and hashes",
+    "publisher": "Akhbarona",
+    "collection": "SANAD_SUBSET.zip/akhbarona",
+    "outer_sha256": "e80a437e19db95fb455d6dee39602351fb953168fab09b9a2c65e75903364ef5",
+    "inner_sha256": "1799a2e5c4774c7ea593271d09271120b30978410cc73c41d49b2663483aecee",
+    "release_claim": "Do not claim verified Mendeley V2 without release evidence",
+    "redistribution": "Raw news and trained retrieval bundles excluded from submission ZIP"
+  },
+  "original_split_policy": "Original train/test partitions pooled, then fresh duplicate-filtered splits; not comparable to original SANAD benchmark",
+  "fields": {
+    "text": "Body only; Title excluded from all classifier, embedding and retrieval input",
+    "label": "category directory",
+    "reference": "Title retained for headline-overlap proxy ROUGE, not gold multi-sentence summary"
+  },
+  "semantic_deduplication_limit": "No exact normalized duplicate or Jaccard>=0.85 word-trigram duplicate remains among selected records. Semantic paraphrases/shared events may remain."
+}

@@ -1,0 +1,6 @@
+{
+  "test_articles": 735,
+  "headline_verbatim_in_body": 113,
+  "headline_not_verbatim_in_body": 622,
+  "note": "Title field was never concatenated to Body. Some original bodies repeat the headline. All-article proxy ROUGE can be inflated by these copies. Report the separate non-verbatim subset; not a gold-summary evaluation. No model or split was changed."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "notebook": "01_data_and_preprocessing.ipynb",
+    "executed_code_cells": 4,
+    "status": "passed",
+    "dataset": "real SANAD Akhbarona frozen 4900-article study",
+    "executor": "Local Python cells with headless display adapter; not Jupyter kernel or Google Colab"
+  },
+  {
+    "notebook": "02_representations_and_embeddings.ipynb",
+    "executed_code_cells": 3,
+    "status": "passed",
+    "dataset": "real SANAD Akhbarona frozen 4900-article study",
+    "executor": "Local Python cells with headless display adapter; not Jupyter kernel or Google Colab"
+  },
+  {
+    "notebook": "03_models_and_experiments.ipynb",
+    "executed_code_cells": 3,
+    "status": "passed",
+    "dataset": "real SANAD Akhbarona frozen 4900-article study",
+    "executor": "Local Python cells with headless display adapter; not Jupyter kernel or Google Colab"
+  },
+  {
+    "notebook": "04_error_analysis.ipynb",
+    "executed_code_cells": 3,
+    "status": "passed",
+    "dataset": "real SANAD Akhbarona frozen 4900-article study",
+    "executor": "Local Python cells with headless display adapter; not Jupyter kernel or Google Colab"
+  },
+  {
+    "notebook": "05_demo.ipynb",
+    "executed_code_cells": 3,
+    "status": "passed",
+    "dataset": "real SANAD Akhbarona frozen 4900-article study",
+    "executor": "Local Python cells with headless display adapter; not Jupyter kernel or Google Colab"
+  }
+]

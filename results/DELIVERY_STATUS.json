@@ -1,0 +1,28 @@
+{
+  "technical_pipeline": "complete on real SANAD subset",
+  "submission_ready": false,
+  "reason": "Required human/external evidence remains absent; do not represent the university submission as fully compliant.",
+  "report_pages": 14,
+  "slides": 12,
+  "notebooks": 5,
+  "classification_failures": 53,
+  "detailed_error_cases": 12,
+  "remaining": [
+    "30 genuine human summary ratings and independent references",
+    "Actual student contribution history/hours and co-signatures",
+    "Exact dataset release/licence evidence",
+    "Shared-drive dataset/model link",
+    "Google Colab service execution not verified"
+  ],
+  "data_models_location": "Outside submission ZIP, preserved in sibling data_external and models_external",
+  "final_automated_checks": {
+    "unit_tests": 21,
+    "unit_failures": 0,
+    "unit_errors": 0,
+    "notebooks": 5,
+    "code_cells": 16,
+    "real_saved_predictions_reproduced": true,
+    "demo_apptest": "passed",
+    "pdf_layout": "passed"
+  }
+}

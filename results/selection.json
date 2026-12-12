@@ -1,0 +1,21 @@
+{
+  "best_classifier": "tfidf_svm_no_stem",
+  "best_sparse": "tfidf_svm_no_stem",
+  "best_dense": "w2v100_svm",
+  "selected_families": [
+    "bow_nb",
+    "majority",
+    "tfidf_nb_a01",
+    "tfidf_svm_no_stem",
+    "w2v100_svm"
+  ],
+  "seeds": [
+    13,
+    37,
+    73
+  ],
+  "selection_metric": "validation macro-F1 mean; deterministic lexical tie break",
+  "training_policy": "train only; no train+validation refit; seed 13 used for demo, never selected by test score",
+  "split_sha256": "0dcde46db8e734d228bfb72cce1cc5107d9d9ce6b9da9daebc6eb0e99694421a",
+  "sample_sha256": "85f1e296b27b3c60f46b95243d700d6998f319624c9a12fc2421eefbd0570fba"
+}
