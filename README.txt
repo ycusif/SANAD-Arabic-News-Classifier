@@ -1,132 +1,239 @@
-D01 NEW TEAM 1 — ARABIC NEWS CLASSIFIER & SUMMARIZER (SANAD)
-Final local delivery: 12 December 2026
+# SANAD — Arabic News Classification & Summarization
 
-TEAM
-Youssef Mohamed Amin Mohamed Ahmed Amin — 202304504
-Amr Khaled Said Ahmed Wedn — 202301964
-Mohamed Mahmoud Adel Higazy — 202303750
-Ziad Ibrahim Mohamed Abdelaziz Mohamed — 202303097
+**An end-to-end NLP project for Arabic news classification, semantic retrieval, and extractive summarization.**
 
-QUICK START ON THIS WINDOWS MACHINE
-Open PowerShell and run:
-  cd "C:\Users\Lenovo\Downloads\D01_New_Team_1\D01 New Team 1"
-  powershell -ExecutionPolicy Bypass -File .\launch_demo.ps1
-Then open http://localhost:8501 . Stop with Ctrl+C.
-The launcher uses the existing parent .venv and models_external/demo_bundle.joblib.
-The app predicts categories, extracts summaries, retrieves related training articles,
-shows learned Word2Vec neighbours, and displays measured evaluation tables.
-No external prediction API is used.
+SANAD explores traditional machine-learning approaches and neural word embeddings for seven-category Arabic news classification. It combines a reproducible experimental pipeline with a local interactive application.
 
-ON ANOTHER MACHINE
-Use Python 3.12 (the measured environment); setup.ps1 creates a local environment
-and installs requirements.txt. Package installation requires internet access.
-Raw data and trained models are deliberately outside this submission ZIP.
-Either transfer the existing trusted models_external folder beside the team folder,
-or reproduce from the same local archive as described below. Only load trusted
-joblib files. The exact observed environment is in results/verification/.
+## Project Overview
 
-DATA AND PROVENANCE
-Archive: ../data_external/Arabicdataset.zip
-SHA256: e80a437e19db95fb455d6dee39602351fb953168fab09b9a2c65e75903364ef5
-The archive contains Akhbarona.zip (78,428 records), Arabiya.zip (71,246),
-Khaleej.zip (45,500), and SANAD_SUBSET.zip (110,900 overlapping records).
-These are overlapping collections; their sum is NOT a unique SANAD size.
-Use only SANAD_SUBSET/akhbarona: 46,900 articles, 6,700 in each category:
-Culture, Finance, Medical, Politics, Religion, Sports, Tech.
-Directory names supply the category. Files have Title and Body fields.
-Only Body enters model input; titles are held-out headline-overlap references.
-Publisher sources are not merged. The original partitions are pooled before a
-new fixed split; these scores are not the original SANAD benchmark scores.
-Full-source exact filtering removes 462 redundant records, 138 conflicting-group
-records and 25 short representatives. Candidate near-duplicate filtering uses
-word-trigram Jaccard >=0.85. The final balanced sample contains 4,900 articles:
-3,430 train, 735 validation, 735 test (490/105/105 per class); split seed2026.
-All selected records pass independent exact/near-duplicate checks. Semantic
-paraphrases and articles about the same event may remain.
-Missing fields, archive distributions and duplicates are in archive_audit.json
-and dataset_audit.json. No release/licence file was present. Windows download
-metadata identifies data.mendeley.com, but neither exact V2 nor a licence is
-verified. Do not assume a redistribution licence or claim full-dataset results.
+The project investigates how different text representations affect Arabic news classification and retrieval.
 
-REPRODUCING THE MEASURED PIPELINE (OFFLINE DATA)
-From the team folder, with its environment active:
-  python src/run_pipeline.py
-On this machine, this command preserves completed runs and evaluation locks.
-On a fresh machine, place the existing Arabicdataset.zip in ../data_external/;
-new metrics default to ../reproduction_results so shipped evidence stays intact.
-Optional explicit directories:
-  python src/run_pipeline.py --data "../data_external" --models "../models_external" --results "../reproduction_results"
-Never use shipped final results as a fresh run's output directory when models
-are absent. Do not delete test locks or retune using test-set performance.
-The archive parser checks the exact SHA256 and refuses an undocumented version.
-Vocabulary, IDF, Word2Vec and scaling are fit on training documents only.
-The protocol compares 13 configurations at seeds13/37/73: 39 validation runs,
-then five validation-selected classifier families at three seeds: 15 test runs.
-Word2Vec is manual NumPy SGNS, dimensions50/100, window3, epochs3, negative5,
-min_count3, max vocabulary20,000, at most200 tokens/article. CPU training can
-take substantial time; existing models are reused whenever possible.
+Given an Arabic news article, SANAD can:
 
-NOTEBOOKS
-Run notebooks01 through05 in order. Each has a Colab bootstrap: mount Drive,
-upload the submission ZIP, install dependencies, and reuse persistent paths.
-Place the existing dataset in MyDrive/SANAD_D01/data_external/Arabicdataset.zip.
-No notebook downloads a dataset. Fresh results go to reproduction_results.
-Environment overrides: SANAD_PACKAGE, SANAD_DATA_DIR, SANAD_MODELS_DIR,
-SANAD_RESULTS_DIR. Notebook05 starts Streamlit; stop its process after use.
-All code cells were executed locally on the real SANAD artifacts using a
-headless Python display adapter. This is not a Google Colab/Jupyter-kernel
-verification; see results/verification/notebook_checks.json.
+- Classify it into one of seven news categories.
+- Generate an extractive summary.
+- Retrieve related articles from the training collection.
+- Display learned Word2Vec word neighbours.
+- Present evaluation results and model comparisons.
 
-MEASURED RESULTS — TEST MACRO-F1, MEAN +/- SAMPLE SD OVER THREE SEEDS
-Majority:                  0.035714 +/- 0
-BoW Multinomial NB:         0.941911 +/- 0
-TF-IDF NB (alpha0.1):       0.928338 +/- approximately0
-TF-IDF SVM (no stemming):   0.928009 +/- 0
-Word2Vec100 SVM:            0.900391 +/- 0.004355
-Deployment is the validation-selected TF-IDF SVM/no-stem, seed13.
-BoW NB has the highest observed test score; the test did not select deployment.
-Removing stemming improves validation macro-F1 by0.005576. The bigram
-experiment also increases vocabulary size, so it is not a one-factor ablation.
-Retrieval P@5: TF-IDF0.873197, Word2Vec0.804444, random0.146939.
-Relevance means shared category, not a shared news event.
-Headline-proxy ROUGE-L: lead0.125698, scored0.134799 over735 articles.
-113 bodies naturally repeat their headline. For the622 remaining articles:
-lead0.088788, scored0.093759. This is NOT gold-summary quality evaluation.
-Fifty-three genuine classification errors are saved; twelve have detailed
-interpretations and exact SVM margin-feature contributions. Interpretations
-are assistant analyses, not human annotations or proven causes.
+The application runs locally. **No external generative-AI or prediction API is used.**
 
-SUBMISSION CONTENTS
-notebooks/: the five required notebooks with real execution outputs.
-src/: preprocessing, manual algorithms/Word2Vec, training, evaluation,
-      local ingestion, demo, tests, document and ZIP generation.
-results/: measured metrics, all test predictions, plots, configurations,
-          audits, error analyses and verification evidence.
-report/: 14-page technical report and 12-slide presentation.
-contributions/: four unsigned individual contribution forms.
-README.txt, links.txt, requirements.txt, setup.ps1, launch_demo.ps1.
-Large models, raw text corpora, environments, caches and obsolete handoffs
-are excluded. Brief error excerpts are retained only as required analysis.
+## Results
 
-VERIFICATION AND REBUILD
-  python src/test_system.py
-  python src/verify_delivery.py
-  python src/build_documents.py
-  python src/package_submission.py
-The verifier checks real saved predictions, frozen data hashes, Streamlit
-article/summary/retrieval/neighbours/input validation and source compilation.
-Final notebook execution and package checks are also saved under verification/.
-PDFs are raster-rendered: visually readable but their text is not selectable.
+The final evaluation uses a balanced dataset of 4,900 articles, with a fixed train/validation/test split.
 
-OUTSTANDING REQUIREMENTS THAT CANNOT BE FABRICATED
-Thirty genuine human summary reviews and independent reference summaries:
-../data_external/human_summary_review.csv is prepared, but no ratings are filled.
-After actual review, run:
-  python src/experiment.py summaries --reviews "../data_external/human_summary_review.csv" --results results
-The four contribution PDFs require each student's actual historical work/hours
-and teammate co-signature. Suggested responsibility is not claimed work history.
-Exact dataset release/licence evidence, a real shared-drive dataset/model link,
-and actual Google Colab service execution remain unverified or absent.
-Automated technical deliverables are complete; these human/external requirements
-remain disclosed in the report and delivery status. No results, hours, signatures,
-licence, citations or shared links have been invented.
+### Classification
+
+Test macro-F1, mean ± sample standard deviation across three seeds:
+
+| Model | Test Macro-F1 |
+|---|---:|
+| Majority baseline | 0.0357 ± 0 |
+| Bag-of-Words + Multinomial Naive Bayes | **0.9419 ± 0** |
+| TF-IDF + Naive Bayes | 0.9283 ± approximately 0 |
+| TF-IDF + SVM | 0.9280 ± 0 |
+| Word2Vec (100 dimensions) + SVM | 0.9004 ± 0.0044 |
+
+**Key finding:** Bag-of-Words with Multinomial Naive Bayes achieved the highest observed test macro-F1. The deployed classifier is the validation-selected TF-IDF + SVM configuration, rather than a model selected using test performance.
+
+### Retrieval
+
+Precision@5:
+
+| Representation | P@5 |
+|---|---:|
+| TF-IDF | **0.8732** |
+| Word2Vec | 0.8044 |
+| Random baseline | 0.1469 |
+
+Retrieval relevance is defined by shared category, not necessarily by coverage of the same news event.
+
+### Summarization
+
+Headline-proxy ROUGE-L:
+
+| Method | ROUGE-L |
+|---|---:|
+| Lead baseline | 0.1257 |
+| Scored extractive summarizer | 0.1348 |
+
+These scores use article headlines as imperfect reference proxies, not human-written gold summaries. After excluding 113 articles whose bodies repeat their headlines, the scores are 0.0888 and 0.0938, respectively.
+
+### Error Analysis
+
+The project contains 53 genuine classification errors, with 12 detailed case studies and SVM margin-feature analysis.
+
+The interpretations are analytical observations, not human annotations or proven explanations of model behaviour.
+
+## Methodology
+
+The experimental pipeline covers five NLP topics:
+
+1. **Text Representation:** Bag-of-Words and TF-IDF.
+2. **Word Embeddings:** Word2Vec trained using manually implemented NumPy Skip-Gram with Negative Sampling (SGNS).
+3. **Text Classification:** Naive Bayes and Support Vector Machines.
+4. **Semantic Retrieval:** Similarity-based document retrieval using sparse and dense representations.
+5. **Text Summarization:** Extractive summarization with headline-proxy ROUGE evaluation.
+
+### Experimental Design
+
+- Fixed random split seed: `2026`.
+- 3,430 training articles.
+- 735 validation articles.
+- 735 test articles.
+- Seven balanced categories.
+- Vocabulary, IDF, Word2Vec, and scaling are fitted using training documents only.
+- Model selection is performed using validation data.
+- Test data is reserved for final evaluation.
+- Thirteen configurations are compared across three validation seeds, followed by fifteen final test runs.
+
+Word2Vec uses 50- and 100-dimensional embeddings, a context window of 3, three training epochs, five negative samples, and a maximum vocabulary of 20,000 words.
+
+## Dataset
+
+The experiments use a subset of the Arabic SANAD news collection.
+
+The selected source contains 46,900 articles across seven categories:
+
+- Culture
+- Finance
+- Medical
+- Politics
+- Religion
+- Sports
+- Technology
+
+A balanced sample of 4,900 articles was selected, with 700 articles per category.
+
+The preprocessing pipeline includes exact-duplicate filtering, conflicting-group handling, short-document filtering, and near-duplicate detection using word-trigram Jaccard similarity.
+
+The source collections contain overlapping records. Their individual record counts must not be added together as a unique dataset size.
+
+**Dataset availability and licensing:** The original dataset archive is not included in this repository. No verified redistribution licence was identified. Obtain the dataset independently and verify its applicable terms before use.
+
+## Interactive Demo
+
+The Streamlit application provides:
+
+- Arabic article input.
+- Predicted news category.
+- Extractive summary.
+- Related-article retrieval.
+- Word2Vec nearest-neighbour exploration.
+- Evaluation tables and experimental results.
+
+### Run Locally
+
+Requirements: Python 3.12 and the dependencies in `requirements.txt`.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ycusif/SANAD-Arabic-News-Classifier.git
+cd SANAD-Arabic-News-Classifier
+```
+
+Install dependencies:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+The demo also requires the trained model bundle, which is intentionally excluded from the repository. Place the trusted `demo_bundle.joblib` at:
+
+```text
+models_external/demo_bundle.joblib
+```
+
+The launcher expects this directory beside the project folder, or you can configure the model path using the project's supported environment settings.
+
+Launch:
+
+```powershell
+.\launch_demo.ps1
+```
+
+Open `http://localhost:8501` in your browser. Stop the application with `Ctrl+C`.
+
+**Note:** The model bundle and original dataset are not distributed with this repository. The demo cannot run until the required model artifact is supplied.
+
+## Repository Structure
+
+```text
+SANAD-Arabic-News-Classifier/
+│
+├── notebooks/
+│   ├── 01_data_and_preprocessing.ipynb
+│   ├── 02_text_representation_and_embeddings.ipynb
+│   ├── 03_classification.ipynb
+│   ├── 04_evaluation_and_analysis.ipynb
+│   └── 05_demo.ipynb
+│
+├── src/
+│   ├── preprocessing and data handling
+│   ├── text representation and embeddings
+│   ├── model training and evaluation
+│   ├── retrieval and summarization
+│   ├── Streamlit application
+│   └── verification and testing
+│
+├── results/
+│   ├── metrics and predictions
+│   ├── experimental configurations
+│   ├── evaluation plots
+│   ├── dataset audits
+│   └── error analysis and verification
+│
+├── report/
+│   ├── technical report
+│   └── presentation
+│
+├── contributions/
+│
+├── README.md
+├── requirements.txt
+├── setup.ps1
+└── launch_demo.ps1
+```
+
+## Reproducibility and Verification
+
+The repository includes saved experimental outputs, audit records, model comparisons, and verification evidence.
+
+Run the project checks:
+
+```bash
+python src/test_system.py
+python src/verify_delivery.py
+```
+
+To reproduce the experimental pipeline, obtain the original dataset archive and follow the instructions in the reproducibility documentation.
+
+**Important:** Reproducing the complete pipeline can require substantial CPU time, particularly for Word2Vec training. Existing trained models are reused when available.
+
+The notebooks include Google Colab bootstrap instructions. Their code cells were executed locally using the project artifacts; execution in an actual Google Colab environment has not been independently verified.
+
+## Limitations and Outstanding Evaluation
+
+- Thirty genuine human summary reviews have not yet been completed.
+- Headline-proxy ROUGE is not a substitute for human summary evaluation.
+- Dataset redistribution licensing has not been verified.
+- The trained model bundle and raw dataset are not included.
+- Google Colab service execution remains unverified.
+- Contribution forms require actual student records and teammate co-signatures.
+
+These limitations are disclosed rather than represented as completed experiments.
+
+**SANAD — Arabic NLP, from text representation to an interactive classification and retrieval system.**
