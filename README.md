@@ -1,4 +1,4 @@
-#SANAD — Arabic News Classification & Summarization
+# SANAD — Arabic News Classification & Summarization
 
 **An end-to-end NLP project for Arabic news classification, semantic retrieval, and extractive summarization.**
 
